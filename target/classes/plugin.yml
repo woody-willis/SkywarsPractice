@@ -1,0 +1,71 @@
+name: SkywarsPractice
+version: 1.0
+api-version: "1.8.8"
+author: OffensivelyKind
+depend: [Citizens]
+main: uk.co.ndaeasy.skywarspractice.Main
+commands:
+  pearlfight:
+    description: Queue Pearl Fights
+    usage: /<command>
+    permission: skywarspractice.pearlfight
+  leavepearlqueue:
+    description: Leave Pearl Fights Queue
+    usage: /<command>
+    permission: skywarspractice.pearlfight
+  viewpearlqueue:
+    description: View Queue of Pearl Fights
+    usage: /<command>
+    permission: skywarspractice.viewpearlfightqueue
+  lootpractice:
+    description: Queue Loot Practice
+    usage: /<command>
+    permission: skywarspractice.lootpractice
+  leavelootqueue:
+    description: Leave Loot Practice Queue
+    usage: /<command>
+    permission: skywarspractice.lootpractice
+  viewlootqueue:
+    description: View Queue of Loot Practice
+    usage: /<command>
+    permission: skywarspractice.viewlootpracticequeue
+  botduel:
+    description: Queue Bot Duel
+    usage: /<command>
+    permission: skywarspractice.botduel
+  leavebotqueue:
+    description: Leave Bot Duel Queue
+    usage: /<command>
+    permission: skywarspractice.lootpractice
+  viewbotqueue:
+    description: View Queue of Bot Duel
+    usage: /<command>
+    permission: skywarspractice.viewlootpracticequeue
+  spawn:
+    description: Go to spawn
+    usage: /<command>
+    permission: skywarspractice.spawn
+  hub:
+    description: Go to spawn
+    usage: /<command>
+    permission: skywarspractice.spawn
+  lobby:
+    description: Go to spawn
+    usage: /<command>
+    permission: skywarspractice.spawn
+  leave:
+    description: Leave Queue or Game
+    usage: /leave
+    permission: skywarspractice.leave
+  l:
+    description: Leave Queue or Game
+    usage: /l
+    permission: skywarspractice.leave
+  discord:
+    description: Join our Discord!
+    usage: /discord
+    permission: skywarspractice.discord
+  lootpracticewin:
+    description: Admin only.
+    usage: /<command>
+    permission: skywarspractice.lootpracticewin
